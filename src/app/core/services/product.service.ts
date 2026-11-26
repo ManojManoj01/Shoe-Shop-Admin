@@ -45,7 +45,7 @@ export class AdminProductService {
   private http = inject(HttpClient);
 
   // Base API URL stripped of any trailing '/api' to avoid duplicate paths like /api/api/...
-  private apiUrl = (environment.apiUrl || 'http://localhost:8080').replace(/\/api\/?$/, '');
+  private apiUrl = (environment.apiUrl || 'https://shoe-shop-backend-1-fpu4.onrender.com').replace(/\/api\/?$/, '');
   private productsApiUrl = `${this.apiUrl}/api/products`;
   private adminApiUrl = `${this.apiUrl}/api/admin`;
 
@@ -288,6 +288,6 @@ export class AdminProductService {
       return trimmed;
     }
     const cleanPath = trimmed.startsWith('/') ? trimmed : `/${trimmed}`;
-    return `http://localhost:8080${cleanPath}`;
+    return `${this.apiUrl}${cleanPath}`;
   }
 }

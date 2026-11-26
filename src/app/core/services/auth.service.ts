@@ -31,7 +31,7 @@ export class AdminAuthService {
     return !!token && !!user && user.role === 'ROLE_ADMIN';
   });
 
-  private adminAuthApiUrl = `${environment.apiUrl}/admin`;
+  private adminAuthApiUrl = `${(environment.apiUrl || 'https://shoe-shop-backend-1-fpu4.onrender.com').replace(/\/api\/?$/, '')}/api/admin`;
 
   constructor() {
     if (this.isBrowser) {

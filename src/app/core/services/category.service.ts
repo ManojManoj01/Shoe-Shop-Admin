@@ -17,7 +17,7 @@ import {
 })
 export class AdminCategoryService {
   private http = inject(HttpClient);
-  private categoriesApiUrl = `${environment.apiUrl}/categories`;
+  private categoriesApiUrl = `${(environment.apiUrl || 'https://shoe-shop-backend-1-fpu4.onrender.com').replace(/\/api\/?$/, '')}/api/categories`;
 
   // Reactive BehaviorSubject so all components (Add Product, Category List, etc.) update instantly
   private categoriesSubject = new BehaviorSubject<Category[]>(getAllCategoriesMerged());

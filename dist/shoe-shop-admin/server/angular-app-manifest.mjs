@@ -52,7 +52,7 @@ export default {
 ],
   entryPointToBrowserMapping: undefined,
   assets: {
-    'index.csr.html': {size: 13408, hash: '8e2ca873aadc4e92', text: () => import('./assets-chunks/index_csr_html.mjs').then(m => m.default)},
-    'index.server.html': {size: 1491, hash: 'a23fe837be9acd4d', text: () => import('./assets-chunks/index_server_html.mjs').then(m => m.default)}
+    'index.csr.html': {size: 13408, hash: 'c54a4624115d7976', text: () => import('./assets-chunks/index_csr_html.mjs').then(m => m.default)},
+    'index.server.html': {size: 1491, hash: '3cce1aebf96a3cf1', text: () => import('./assets-chunks/index_server_html.mjs').then(m => m.default)}
   },
 };

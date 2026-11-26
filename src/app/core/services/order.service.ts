@@ -9,7 +9,7 @@ import { Order } from '../models/order.model';
 })
 export class AdminOrderService {
   private http = inject(HttpClient);
-  private ordersApiUrl = `${environment.apiUrl}/orders`;
+  private ordersApiUrl = `${(environment.apiUrl || 'https://shoe-shop-backend-1-fpu4.onrender.com').replace(/\/api\/?$/, '')}/api/orders`;
 
   public getOrders(): Observable<Order[]> {
     return this.http.get<Order[]>(this.ordersApiUrl);
